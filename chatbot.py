@@ -2,14 +2,14 @@ from dotenv import load_dotenv
 import os
 from groq import Groq
 
-# Load API key
+
 load_dotenv()
 api_key = os.getenv("GROQ_API_KEY")
 
-# Initialize Groq client
+
 client = Groq(api_key=api_key)
 
-# Load company info
+
 with open("company_info.txt", "r", encoding="utf-8") as file:
     company_knowledge = file.read()
 
@@ -54,12 +54,12 @@ def chat():
     while True:
         user_input = input("You: ").strip().lower()
 
-        # ✅ Check exit BEFORE sending to model
+        
         if user_input in ["exit", "quit", "bye"]:
             print("Goodbye! 👋")
             break
 
-        # If input is empty, skip iteration
+        
         if not user_input:
             continue
 
