@@ -10,7 +10,7 @@ api_key = os.getenv("GROQ_API_KEY")
 client = Groq(api_key=api_key)
 
 
-with open("company_info.txt", "r", encoding="utf-8") as file:
+with open("clean_text.txt", "r", encoding="utf-8") as file:
     company_knowledge = file.read()
 
 def ask_groq_stream(question, context):
